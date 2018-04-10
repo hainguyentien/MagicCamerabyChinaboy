@@ -6,3 +6,5 @@
 .DS_Store
 /build
 /captures
+config.bat
+node_modules
